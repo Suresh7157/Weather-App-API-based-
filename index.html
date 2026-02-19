@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+    <span class="icon">🌙</span>
+  </button>
+
+  <div class="container">
+    <div class="header">
+      <h1 class="title">Weather Dashboard</h1>
+      <button class="unit-toggle" id="unitToggle">°F</button>
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Loader -->
+    <div class="loader hidden" id="loader"></div>
+
+    <!-- Status -->
+    <p id="statusText" class="status"></p>
+
+    <!-- Weather Card -->
+    <div class="weather-card hidden" id="weatherCard">
+      <div class="card-header">
+        <div>
+          <h2 id="cityName">City</h2>
+          <p id="dateText" class="date">--</p>
+        </div>
+        <img id="weatherIcon" src="" alt="Weather Icon" class="weather-icon-large" />
+      </div>
+
+      <div class="main-weather">
+        <h1 id="temp">0°C</h1>
+        <p id="condition" class="condition">Condition</p>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <p class="label">Feels Like</p>
+          <p id="feelsLike" class="value">--°C</p>
+        </div>
+        <div class="detail">
+          <p class="label">Humidity</p>
+          <p id="humidity" class="value">--%</p>
+        </div>
+        <div class="detail">
+          <p class="label">Wind Speed</p>
+          <p id="wind" class="value">-- m/s</p>
+        </div>
+        <div class="detail">
+          <p class="label">Pressure</p>
+          <p id="pressure" class="value">-- mb</p>
+        </div>
+      </div>
+
+      <p class="last-updated">Last updated: <span id="lastUpdated">--</span></p>
+    </div>
+
+    <!-- 5-Day Forecast -->
+    <div class="forecast-section hidden" id="forecastSection">
+      <h3 class="forecast-title">5-Day Forecast</h3>
+      <div class="forecast-container" id="forecastContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
